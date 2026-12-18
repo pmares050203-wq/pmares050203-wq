@@ -11,8 +11,7 @@ Me muevo entre el desarrollo web full stack y la gestión de proyectos tecnológ
 
 | Proyecto | Qué es | Tecnología |
 | --- | --- | --- |
-| [WEB-GPS](https://github.com/pmares050203-wq/WEB-GPS) | Web bilingüe del grupo de investigación GPS (DSIC, UPV), desarrollada en mis prácticas | Laravel 12, PHP, Blade, Tailwind CSS |
-| [TFG · Generador de instancias JSP](https://gps.webs.upv.es/tfg/) | Mi Trabajo Fin de Grado (nota: 8,5): generador de instancias del Job Shop Scheduling Problem, con demo online | Web |
+| [WEB-GPS](https://github.com/pmares050203-wq/WEB-GPS) · [demo](https://gps.webs.upv.es/tfg/) | Mi TFG (nota: 8,5): web bilingüe del grupo de investigación GPS (DSIC, UPV) con generador de instancias del Job Shop Scheduling Problem, desarrollada en mis prácticas | Laravel 12, PHP, Blade, Tailwind CSS |
 
 ### 🛠️ Tecnologías
 
